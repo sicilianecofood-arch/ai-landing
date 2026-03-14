@@ -1,0 +1,456 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Future Landing</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+font-family:'Inter',sans-serif;
+background:#030617;
+color:white;
+overflow-x:hidden;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+position:relative;
+overflow:hidden;
+animation:zoomIntro 3s ease forwards;
+}
+
+@keyframes zoomIntro{
+0%{transform:scale(1.2);opacity:0}
+100%{transform:scale(1);opacity:1}
+}
+
+#globeCanvas{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+z-index:1;
+}
+
+#particles{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+z-index:2;
+pointer-events:none;
+}
+
+.interface-lines{
+position:absolute;
+width:100%;
+height:100%;
+background:
+linear-gradient(90deg, transparent 49%, rgba(0,255,255,0.05) 50%, transparent 51%),
+linear-gradient(transparent 49%, rgba(255,0,255,0.05) 50%, transparent 51%);
+background-size:200px 200px;
+animation:gridMove 30s linear infinite;
+z-index:0;
+}
+
+@keyframes gridMove{
+from{transform:translateY(0)}
+to{transform:translateY(200px)}
+}
+
+.hero-content{
+position:relative;
+z-index:3;
+max-width:900px;
+padding:40px;
+}
+
+.gradient{
+background:linear-gradient(90deg,#00e5ff,#7c4dff,#ff4dd2);
+-webkit-background-clip:text;
+color:transparent;
+}
+
+h1{
+font-size:90px;
+margin-bottom:20px;
+font-weight:800;
+}
+
+.hero p{
+font-size:22px;
+color:#cbd5f5;
+margin-bottom:40px;
+}
+
+.button{
+display:inline-block;
+padding:18px 40px;
+border-radius:40px;
+background:linear-gradient(90deg,#6c63ff,#ff4dd2);
+text-decoration:none;
+color:white;
+font-weight:600;
+}
+
+/* SECTIONS */
+
+section{
+padding:120px 20px;
+position:relative;
+}
+
+.container{
+max-width:1100px;
+margin:auto;
+}
+
+h2{
+font-size:48px;
+text-align:center;
+margin-bottom:20px;
+}
+
+.section-text{
+max-width:700px;
+margin:0 auto 60px;
+text-align:center;
+color:#94a3b8;
+font-size:18px;
+}
+
+/* CARDS */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:40px;
+}
+
+.card{
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(20px);
+border-radius:20px;
+padding:30px;
+transform:translateY(60px);
+opacity:0;
+transition:0.8s;
+}
+
+.card.visible{
+transform:translateY(0);
+opacity:1;
+}
+
+.card h3{
+margin-bottom:10px;
+}
+
+.card p{
+color:#94a3b8;
+font-size:15px;
+line-height:1.5;
+}
+
+/* FEATURES */
+
+.features{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:40px;
+margin-top:60px;
+}
+
+.feature{
+background:rgba(255,255,255,0.04);
+border-radius:20px;
+padding:40px;
+}
+
+/* CTA */
+
+.cta{
+text-align:center;
+padding:140px 20px;
+background:linear-gradient(120deg,#0a0f2c,#030617);
+}
+
+.cta h2{
+font-size:52px;
+margin-bottom:20px;
+}
+
+.cta p{
+color:#94a3b8;
+font-size:20px;
+margin-bottom:40px;
+}
+
+/* FOOTER */
+
+.footer{
+text-align:center;
+padding:60px;
+color:#64748b;
+font-size:14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="interface-lines"></div>
+<div id="globeCanvas"></div>
+<canvas id="particles"></canvas>
+
+<div class="hero-content">
+
+<h1 class="gradient">AI</h1>
+
+<p>
+Artificial Intelligence is transforming creativity, productivity and innovation.
+</p>
+
+<a href="#learn" class="button">Start Learning AI</a>
+
+</div>
+
+</section>
+
+
+<!-- WHY AI -->
+
+<section id="learn">
+
+<div class="container">
+
+<h2 class="gradient">Why Learn AI Today</h2>
+
+<p class="section-text">
+AI tools help people automate tasks, generate ideas and build digital products faster than ever before.
+</p>
+
+<div class="cards">
+
+<div class="card">
+<h3>Boost Productivity</h3>
+<p>Automate repetitive work and complete projects in minutes instead of hours.</p>
+</div>
+
+<div class="card">
+<h3>Create Content</h3>
+<p>Generate images, videos, text and designs with AI tools.</p>
+</div>
+
+<div class="card">
+<h3>Future Careers</h3>
+<p>New roles are emerging: AI creators, prompt engineers and automation experts.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- WHAT YOU CAN CREATE -->
+
+<section>
+
+<div class="container">
+
+<h2 class="gradient">What You Can Create With AI</h2>
+
+<p class="section-text">
+AI empowers creators, designers and entrepreneurs to build powerful digital experiences.
+</p>
+
+<div class="features">
+
+<div class="feature">
+<h3>AI Images</h3>
+<p>Create illustrations, concept art and graphics instantly.</p>
+</div>
+
+<div class="feature">
+<h3>AI Writing</h3>
+<p>Generate blog posts, marketing content and ideas.</p>
+</div>
+
+<div class="feature">
+<h3>AI Apps</h3>
+<p>Build chatbots, automation tools and smart products.</p>
+</div>
+
+<div class="feature">
+<h3>AI Design</h3>
+<p>Create presentations, UI concepts and visual assets.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CTA -->
+
+<section class="cta">
+
+<h2 class="gradient">The Future Belongs to AI Creators</h2>
+
+<p>
+Start learning AI today and become part of the next generation of digital creators.
+</p>
+
+<a href="#" class="button">Explore AI Tools</a>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<div class="footer">
+AI Future • AI Learning Project
+</div>
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+
+<script>
+
+/* GLOBE */
+
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(75, window.innerWidth/window.innerHeight,0.1,1000);
+
+const renderer = new THREE.WebGLRenderer({alpha:true});
+renderer.setSize(window.innerWidth,window.innerHeight);
+
+document.getElementById("globeCanvas").appendChild(renderer.domElement);
+
+const geometry = new THREE.SphereGeometry(2.4,64,64);
+
+const material = new THREE.MeshBasicMaterial({
+wireframe:true,
+color:0x6ea8ff,
+transparent:true,
+opacity:0.35
+});
+
+const globe = new THREE.Mesh(geometry,material);
+scene.add(globe);
+
+const orbitMaterial = new THREE.MeshBasicMaterial({
+color:0xff4dd2,
+transparent:true,
+opacity:0.4
+});
+
+for(let i=0;i<3;i++){
+const ringGeo = new THREE.TorusGeometry(3 + i*0.2,0.02,16,100);
+const ring = new THREE.Mesh(ringGeo,orbitMaterial);
+ring.rotation.x = Math.PI/2 + i*0.2;
+scene.add(ring);
+}
+
+camera.position.z = 6;
+
+function animate(){
+requestAnimationFrame(animate);
+
+globe.rotation.y += 0.0008;
+
+scene.children.forEach(obj=>{
+if(obj.geometry && obj.geometry.type==="TorusGeometry"){
+obj.rotation.z += 0.001;
+}
+});
+
+renderer.render(scene,camera);
+}
+
+animate();
+
+/* PARTICLES */
+
+const canvas=document.getElementById("particles");
+const ctx=canvas.getContext("2d");
+
+canvas.width=window.innerWidth;
+canvas.height=window.innerHeight;
+
+let particles=[];
+
+for(let i=0;i<120;i++){
+particles.push({
+x:Math.random()*canvas.width,
+y:Math.random()*canvas.height,
+vx:(Math.random()-0.5)*0.4,
+vy:(Math.random()-0.5)*0.4
+})
+}
+
+function draw(){
+
+ctx.clearRect(0,0,canvas.width,canvas.height)
+
+particles.forEach(p=>{
+
+p.x+=p.vx
+p.y+=p.vy
+
+if(p.x<0||p.x>canvas.width)p.vx*=-1
+if(p.y<0||p.y>canvas.height)p.vy*=-1
+
+ctx.beginPath()
+ctx.arc(p.x,p.y,1.5,0,Math.PI*2)
+ctx.fillStyle="#8b5cf6"
+ctx.fill()
+
+})
+
+requestAnimationFrame(draw)
+
+}
+
+draw()
+
+/* SCROLL ANIMATION */
+
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(e=>{
+if(e.isIntersecting){
+e.target.classList.add("visible")
+}
+})
+})
+
+document.querySelectorAll(".card").forEach(el=>observer.observe(el))
+
+</script>
+
+</body>
+</html>
